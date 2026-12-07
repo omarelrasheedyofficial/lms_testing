@@ -1,0 +1,13 @@
+﻿node_modules/
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+**/evidence/execution-logs/
+**/evidence/screenshots/
+**/evidence/*.trace.zip
+**/private-unredacted/
+08-final-report/results.*
+08-final-report/report.html
+.runtime/

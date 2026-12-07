@@ -1,0 +1,11 @@
+  preflight PASS    PF-01 Isolation verified: backends use only the allowlisted test project and loopback; portal .env files (production
+  preflight PASS    PF-02 Source map derived from all four portals: express-rate-limit v8.7.4 with the shared Redis store in every limit
+  preflight PASS    PF-03 The four real backends start in NODE_ENV=production against the test project and the synthetic Admin (with OTP
+  preflight PASS    PF-04 audit_logs catalog recorded: RLS enabled, 0 policies, authenticated privileges select=false insert=false updat
+  preflight PASS    PF-05 Approved group gate satisfied (07 is in approved-groups.json); tests run under the egress guard; cleanup remov
+
+RUN-20261205T200947Z-G07 (07-monitoring-rate-limiting): subtests PASS=6 FAIL=1 BLOCKED=0 SKIPPED=0 NOT APPLICABLE=0
+  TC-53: FAIL     PASS=1 FAIL=1 BLOCKED=0 SKIPPED=0
+  note: Targeted retest (--only TC-53-FIX-ADM-01,TC-53-FIX-ADM-02); other scenarios were not executed in this run and keep their earlier results and run IDs.
+  note: vitest exited 1.
+report: 08-final-report/results.json, results.csv, report.html (3954 records, 0 corrupt run files)

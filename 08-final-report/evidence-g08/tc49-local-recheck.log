@@ -1,0 +1,16 @@
+== ADM
+/api/%E0%A4%A 404 application/json; charset=utf-8 {"success":false,"message":"Endpoint not found."}
+/api/%zz 404 application/json; charset=utf-8 {"success":false,"message":"Endpoint not found."}
+/%E0%A4%A 400 application/json; charset=utf-8 {"success":false,"message":"The request could not be processed."}
+== STU
+/api/%E0%A4%A 404 application/json; charset=utf-8 {"success":false,"message":"Endpoint not found."}
+/api/%zz 404 application/json; charset=utf-8 {"success":false,"message":"Endpoint not found."}
+/%E0%A4%A 400 application/json; charset=utf-8 {"success":false,"message":"The request could not be processed."}
+== LEC
+/api/%E0%A4%A 404 application/json; charset=utf-8 {"success":false,"message":"Endpoint not found."}
+/api/%zz 404 application/json; charset=utf-8 {"success":false,"message":"Endpoint not found."}
+/%E0%A4%A 400 application/json; charset=utf-8 {"success":false,"message":"The request could not be processed."}
+== LAB
+/api/%E0%A4%A 404 application/json; charset=utf-8 {"success":false,"message":"Endpoint not found."}
+/api/%zz 404 application/json; charset=utf-8 {"success":false,"message":"Endpoint not found."}
+/%E0%A4%A 400 application/json; charset=utf-8 {"success":false,"message":"The request could not be processed."}

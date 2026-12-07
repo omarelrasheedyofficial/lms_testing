@@ -1,0 +1,1 @@
+test-double redis (NOT Redis) listening on 127.0.0.1:6390 log=evidence/isolated-redis/key-events.jsonl

@@ -1,0 +1,70 @@
+### GROUP 02 2026-12-05T21:42:25Z
+  preflight PASS    PF-01 Allowlisted test project (DB, Auth and API share one project ID); every portal .env resolves to production and
+  preflight PASS    PF-02 login_email_otp columns complete, RLS enabled, issue/verify functions executable by service_role only: true; t
+  preflight PASS    PF-03 OTP function definitions are explained: the originals equal the production snapshot and the current ones are t
+  preflight PASS    PF-04 With the guard active, Mailjet/Brevo/other hosts are refused (EGRESS_BLOCKED, no socket opened) and the Resend
+  preflight PASS    PF-05 Round trip verified: POST /api/auth/email-otp/send -> 200, exactly one message captured by the loopback sink f
+  preflight PASS    PF-06 Configuration under test recorded (application file hashes, FIX-01/02/03/04/06/07 present, package versions, O
+
+RUN-20261205T214226Z-G02 (02-otp-security): subtests PASS=30 FAIL=7 BLOCKED=1 SKIPPED=1 NOT APPLICABLE=12
+  TC-23: FAIL     PASS=9 FAIL=5 BLOCKED=0 SKIPPED=1
+  TC-19: FAIL     PASS=5 FAIL=2 BLOCKED=0 SKIPPED=0
+  TC-20: PASS     PASS=5 FAIL=0 BLOCKED=0 SKIPPED=0
+  TC-21: PASS     PASS=4 FAIL=0 BLOCKED=0 SKIPPED=0
+  note: vitest exited 1.
+  note: playwright exited 1.
+report: 08-final-report/results.json, results.csv, report.html (4189 records, 0 corrupt run files)
+### GROUP 03 2026-12-05T21:50:54Z
+   preflight PASS    PF-01 Isolation verified: DB, Auth/API and storage share one allowlisted test project ID; every portal .env resolves
+  preflight PASS    PF-02 Schema drift confirmed from saved evidence and a fresh read-only snapshot: columns changed 8, constraints prod
+  preflight PASS    PF-03 Synthetic roles and resources available: admin, lecturer, lab teacher and students with the expected roles, se
+  preflight PASS    PF-04 Admin OTP gate works without bypass: the OTP-gated route is closed (403) before verification, exactly one e-ma
+  preflight PASS    PF-05 Approved Group 01/02 remediations are present in the code under test: FIX-01/02/03 (password policy, Admin cre
+  preflight PASS    PF-06 Application rules derived from source are recorded (validation limits, statuses, grade bounds, date rules) wit
+### GROUP 04 2026-12-05T21:59:16Z
+  preflight PASS    PF-01 Isolation verified: the Auth/API URL, the database and the Storage API resolve to one allowlisted test project
+  preflight PASS    PF-02 Upload surface derived from source: Lecturer POST /lecture-sections/:id/materials, Lab Teacher POST /lab-secti
+  preflight PASS    PF-03 Both buckets are private, PDF-only and limited to 10485760 bytes (read from the Storage API); the application 
+  preflight PASS    PF-04 Synthetic lecturer, lab teacher and student accounts sign in; a G04 fixture (semester, courses, sections, enro
+  preflight PASS    PF-05 Approved earlier remediations are present in the code/database under test: FIX-01 (password policy), FIX-04 (O
+  preflight PASS    PF-06 Approved group gate satisfied (04 is in approved-groups.json) and no G04 leftovers exist; smoke checks are PF-
+
+RUN-20261205T215916Z-G04 (04-file-security): subtests PASS=46 FAIL=1 BLOCKED=0 SKIPPED=0 NOT APPLICABLE=6
+  TC-30: PASS     PASS=13 FAIL=0 BLOCKED=0 SKIPPED=0
+  TC-31: PASS     PASS=6 FAIL=0 BLOCKED=0 SKIPPED=0
+  TC-32: PASS     PASS=9 FAIL=0 BLOCKED=0 SKIPPED=0
+  TC-33: PASS     PASS=7 FAIL=0 BLOCKED=0 SKIPPED=0
+  TC-34: PASS     PASS=4 FAIL=0 BLOCKED=0 SKIPPED=0
+  TC-37: PASS     PASS=1 FAIL=0 BLOCKED=0 SKIPPED=0
+  note: vitest exited 1.
+report: 08-final-report/results.json, results.csv, report.html (4499 records, 0 corrupt run files)
+### GROUP 06 2026-12-05T22:11:52Z
+BLOCKED=0 SKIPPED=2
+  TC-31: PARTIAL  PASS=3 FAIL=0 BLOCKED=0 SKIPPED=3
+  TC-32: PARTIAL  PASS=6 FAIL=0 BLOCKED=0 SKIPPED=3
+  TC-33: PARTIAL  PASS=4 FAIL=0 BLOCKED=0 SKIPPED=3
+  TC-34: PASS     PASS=4 FAIL=0 BLOCKED=0 SKIPPED=0
+  TC-37: PASS     PASS=1 FAIL=0 BLOCKED=0 SKIPPED=0
+  note: vitest exited 1.
+  note: playwright exited 1.
+report: 08-final-report/results.json, results.csv, report.html (4325 records, 0 corrupt run files)
+### GROUP 06 2026-12-05T21:58:41Z
+  preflight PASS    PF-01 Isolation verified: backends and browser use only the allowlisted test project and loopback; portal .env files
+  preflight PASS    PF-02 Source map derived from the code of all four portals: cors(origin: CLIENT_URL || false) without credentials, h
+  preflight FAIL    PF-03 Cannot find module '@vitejs/plugin-react'
+Require stack:
+- D:\CoreCampus-g07-candidate\admin-portal\package.js
+  preflight PASS    PF-04 The four real backends start in NODE_ENV=production against the test project (health 200) and the synthetic Ad
+  preflight PASS    PF-05 Approved group gate satisfied (06 is in approved-groups.json); tests run under the egress guard; cleanup resto
+
+RUN-20261205T215841Z-G06 (06-browser-network-security): subtests PASS=4 FAIL=1 BLOCKED=65 SKIPPED=0 NOT APPLICABLE=0
+  TC-43: BLOCKED  PASS=0 FAIL=0 BLOCKED=9 SKIPPED=0
+  TC-44: BLOCKED  PASS=0 FAIL=0 BLOCKED=6 SKIPPED=0
+  TC-45: BLOCKED  PASS=0 FAIL=0 BLOCKED=9 SKIPPED=0
+  TC-46: BLOCKED  PASS=0 FAIL=0 BLOCKED=9 SKIPPED=0
+  TC-47: BLOCKED  PASS=0 FAIL=0 BLOCKED=10 SKIPPED=0
+  TC-48: BLOCKED  PASS=0 FAIL=0 BLOCKED=13 SKIPPED=0
+  TC-49: BLOCKED  PASS=0 FAIL=0 BLOCKED=9 SKIPPED=0
+  note: Preflight failed (PF-03); live tests NOT executed.
+report: 08-final-report/results.json, results.csv, report.html (4395 records, 0 corrupt run files)
+DONE
